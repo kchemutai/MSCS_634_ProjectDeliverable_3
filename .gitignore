@@ -1,0 +1,85 @@
+
+---
+
+# 🚫 ✅ .gitignore (Mac M2 + Python + VS Code + Jupyter)
+
+```gitignore
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# macOS
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Data Files (optional)
+# =========================
+# Uncomment if you don't want to push dataset
+# data/*.csv
+
+# =========================
+# Environment Variables
+# =========================
+.env
+
+# =========================
+# Build / Dist
+# =========================
+build/
+dist/
+*.egg-info/
+
+# =========================
+# Python Cache
+# =========================
+*.pyo
+*.pyd
+
+# =========================
+# Temporary Files
+# =========================
+*.swp
+*.swo
+*~
+
+# =========================
+# Coverage / Testing
+# =========================
+.coverage
+htmlcov/
+
+# =========================
+# OS Files
+# =========================
+Thumbs.db
